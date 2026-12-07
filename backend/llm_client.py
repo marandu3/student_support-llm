@@ -8,7 +8,7 @@ streaming generator (for SSE) and helpers to inspect available models.
 from typing import AsyncGenerator, Dict, List, Optional
 
 import ollama
-from ollama import AsyncClient
+from ollama import AsyncClient, Client
 
 from config import MODEL_NAME, OLLAMA_HOST
 from exceptions import LLMConnectionError, ModelNotFoundError
@@ -52,7 +52,7 @@ def get_ollama_models() -> List[str]:
         LLMConnectionError: when Ollama cannot be reached.
     """
     try:
-        data = ollama.list()
+        data = Client(host=OLLAMA_HOST).list()
     except Exception as exc:  # ConnectionError and friends
         raise LLMConnectionError(str(exc))
 
@@ -77,7 +77,7 @@ def list_models_detailed() -> List[Dict]:
         LLMConnectionError: when Ollama cannot be reached.
     """
     try:
-        data = ollama.list()
+        data = Client(host=OLLAMA_HOST).list()
     except Exception as exc:
         raise LLMConnectionError(str(exc))
 
@@ -157,7 +157,7 @@ def ask_llm(question: str, context: Optional[str] = None, model: Optional[str] =
     """Synchronous completion. Returns the assistant's full reply text."""
     messages = _build_messages(question, context)
     try:
-        response = ollama.chat(model=model or get_current_model(), messages=messages)
+        response = Client(host=OLLAMA_HOST).chat(model=model or get_current_model(), messages=messages)
     except ollama.ResponseError as exc:
         logger.error("Ollama response error: %s", exc)
         raise ModelNotFoundError(str(exc))

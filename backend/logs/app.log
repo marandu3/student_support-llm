@@ -817,3 +817,50 @@ NameError: name 'IMPROVED_SYSTEM_PROMPT' is not defined
 2026-06-30T22:06:47 | INFO | Registered new user: johnmarandu (role=student)
 2026-06-30T22:07:20 | INFO | INTERACTION {"session_id": "bdbdd6155e2f414181ff6d3d376c708a", "question": "Where can I find information about the Centre for Climate Change Studies at UDSM?", "answer": "You can refer to our Confucius Institute at the University of Dar es Salaam (CI-UDSM) website, which provides resources on various subjects including climate change studies. Additionally, you may want to visit your local library that has subscribed to eleven databases related to information science and environmental sciences as they often carry materials relating to Climate Change Studies: https://www.udsm.ac.tz/web/index.php/institutes/library \nFor more specific climate change studies, you might also want to access the UDSM Virtual Library's free scholarly databases where relevant resources could be found at this link: https://sites.google.com/site/udsmvirtuallibrary/. However, please note that these are just some potential sources and it is recommended to contact your department or faculty for more precise direction on such materials within UDSM itself.", "source": "LLM", "response_time": 14.04, "retrieved_context": [{"text": "r Climate Change Studies CI-UDSM = Confucius Institute at the University of Dar es Salaam CoAF = College of Agricultural Sciences and Food Technology CoD = Committee of Deans CoET = College of Engineering and Technology CoHU = College of Humanities CoICT = College of Information and Communication Technologies CoNAS = College of Natural and Applied Sciences CoSS = College of Social Sciences CVCPT = Committee of Vice-Chancellors and Principals in Tanzania DARUSO = Dar es Salaam University Students", "source": "ALMANAC_2025-2026.pdf", "doc_id": "3a9f2fc5a0fb4a658cfd7c6c2a3d802c", "start": 400, "end": 900, "score": 0.6329}, {"text": "he respective subject areas, both in print and electronic information services. Currently, the library has subscribed to eleven (11) databases (https://www.udsm.ac.tz/web/index.php/institutes/library /subscribed-e-resources) and provides access to forty-nine (49) free access scholarly databases (https://sites.google.com/site/udsmvirtuallibrary/), and seven (7) e-theses and dissertations databases (https://www.udsm.ac.tz/web/index.php/institutes/library/e-theses-and-dissertations). These resource", "source": "UG_UDSM_Prospectus_2023.pdf", "doc_id": "eabe75cd209d4dc68ed4101d8f6c090a", "start": 20800, "end": 21300, "score": 0.5167}, {"text": "Thursday 09 July 2026 e) UDSM Publication Committee 1st Regular Meeting - Tuesday 28 October 2025\n17\n2nd Regular Meeting - Friday 30 January 2026 3rd Regular Meeting - Wednesday 29 April 2026 4th Regular Meeting - Friday 12 June 2026 f) UDSM Research Ethics Committee 1st Regular Meeting - Thursday 16 October 2025 2nd Regular Meeting - Friday 09 January 2026 3rd Regular Meeting - Thursday 09 April 2026 4th Regular Meeting - Monday 22 June 2026 4. MANAGEMENT COMMITTEES a) Committee of Deans (CoD)", "source": "ALMANAC_2025-2026.pdf", "doc_id": "3a9f2fc5a0fb4a658cfd7c6c2a3d802c", "start": 20800, "end": 21300, "score": 0.516}]}
 2026-06-30T22:07:36 | INFO | FEEDBACK session=bdbdd6155e2f414181ff6d3d376c708a user=johnmarandu rating=good comment=None
+2026-07-01T09:47:48 | INFO | Logger initialized successfully.
+2026-07-02T11:12:26 | INFO | Logger initialized successfully.
+2026-07-02T11:13:08 | INFO | Logger initialized successfully.
+2026-07-02T11:13:16 | INFO | MONGO_URL not set; using file/in-memory storage.
+2026-07-02T11:13:16 | INFO | Loaded 3 knowledge-base document(s).
+2026-07-02T11:13:16 | INFO | Produced 2708 chunk(s) from documents.
+2026-07-02T11:13:16 | INFO | Loading embedding model 'all-MiniLM-L6-v2' on cuda
+2026-07-02T11:13:18 | ERROR | RAG warm-up failed (continuing without RAG): Cannot send a request, as the client has been closed.
+2026-07-02T11:14:46 | INFO | Loaded 3 knowledge-base document(s).
+2026-07-02T11:14:54 | ERROR | Ollama response error: llama-server process has terminated: exit status 0xc0000409: The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain control of this application.: CUDA error: shared object initialization failed (status code: 500)
+2026-07-02T11:14:54 | WARNING | Suggestion generation failed; using base set: llama-server process has terminated: exit status 0xc0000409: The system detected an overrun of a stack-based buffer in this application. This overrun could potentially allow a malicious user to gain control of this application.: CUDA error: shared object initialization failed (status code: 500)
+2026-07-02T11:14:56 | INFO | Loaded 3 knowledge-base document(s).
+2026-07-02T11:14:56 | INFO | Produced 2708 chunk(s) from documents.
+2026-07-02T11:14:56 | INFO | Loading embedding model 'all-MiniLM-L6-v2' on cuda
+2026-07-02T11:14:58 | ERROR | RAG retrieval failed; continuing without context: Cannot send a request, as the client has been closed.
+2026-07-02T11:15:03 | INFO | INTERACTION {"session_id": "0cb0650b274940319e4f4bde4d9d112f", "question": "hi", "answer": "Hello! I'm here to help with any University of Dar es Salaam (UDSM) related queries you might have. How can I assist you today?", "source": "LLM", "response_time": 5.55, "retrieved_context": []}
+2026-07-02T11:37:29 | INFO | Logger initialized successfully.
+2026-07-02T11:37:39 | INFO | Logger initialized successfully.
+2026-07-02T11:37:48 | INFO | MONGO_URL not set; using file/in-memory storage.
+2026-07-02T11:37:48 | INFO | Loaded 3 knowledge-base document(s).
+2026-07-02T11:37:48 | INFO | Produced 2708 chunk(s) from documents.
+2026-07-02T11:37:48 | INFO | Loading embedding model 'all-MiniLM-L6-v2' on cuda
+2026-07-02T11:37:58 | INFO | Logger initialized successfully.
+2026-07-02T11:38:04 | INFO | RAG engine warmed up.
+2026-07-02T11:38:06 | INFO | Logger initialized successfully.
+2026-07-02T11:38:07 | INFO | MONGO_URL not set; using file/in-memory storage.
+2026-07-02T11:38:07 | INFO | Loaded 3 knowledge-base document(s).
+2026-07-02T11:38:07 | INFO | Produced 2708 chunk(s) from documents.
+2026-07-02T11:38:07 | INFO | Loading embedding model 'all-MiniLM-L6-v2' on cuda
+2026-07-02T11:38:14 | INFO | MONGO_URL not set; using file/in-memory storage.
+2026-07-02T11:38:14 | INFO | Loaded 3 knowledge-base document(s).
+2026-07-02T11:38:14 | INFO | Produced 2708 chunk(s) from documents.
+2026-07-02T11:38:14 | INFO | Loading embedding model 'all-MiniLM-L6-v2' on cuda
+2026-07-02T11:38:23 | INFO | RAG engine warmed up.
+2026-07-02T11:38:29 | INFO | RAG engine warmed up.
+2026-07-10T13:48:40 | INFO | Logger initialized successfully.
+2026-07-10T13:50:53 | INFO | Logger initialized successfully.
+2026-07-10T13:51:13 | INFO | MONGO_URL not set; using file/in-memory storage.
+2026-07-10T13:51:13 | INFO | Loaded 3 knowledge-base document(s).
+2026-07-10T13:51:13 | INFO | Produced 2708 chunk(s) from documents.
+2026-07-10T13:51:13 | INFO | Loading embedding model 'all-MiniLM-L6-v2' on cuda
+2026-07-10T13:51:56 | INFO | RAG engine warmed up.
+2026-07-10T13:52:59 | INFO | Indexed uploaded file for session efbcea1ff7984e6fa83009dbadce1520 (21 chunks).
+2026-07-10T13:55:11 | INFO | Loaded 3 knowledge-base document(s).
+2026-07-10T13:55:12 | ERROR | Ollama connection error: Server disconnected without sending a response.
+2026-07-10T13:55:12 | WARNING | Suggestion generation failed; using base set: Server disconnected without sending a response.
+2026-07-10T13:55:12 | ERROR | Ollama streaming connection error: Server disconnected without sending a response.
